@@ -1,0 +1,48 @@
+/* Root container for centering content and setting max width */
+#root {
+  max-width: 1280px;   /* limits the width of content */
+  margin: 0 auto;      /* centers the container horizontally */
+  padding: 2rem;       /* adds space inside the container */
+  text-align: center;  /* centers text inside */
+}
+
+/* Logo styles */
+.logo {
+  height: 6em;                  /* sets logo height */
+  padding: 1.5em;               /* spacing around logo */
+  will-change: filter;          /* optimization hint for hover effect */
+  transition: filter 300ms;     /* smooth filter transition on hover */
+}
+
+/* Drop-shadow effect when hovering the logo */
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+
+/* Specific hover effect for React logo */
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+/* Logo spin animation */
+@keyframes logo-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Apply spin animation to the 2nd link's logo if user allows motion */
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* Card styling */
+.card {
+  padding: 2em;
+}
+
+/* Documentation link styling */
+.read-the-docs {
+  color: #888;
+}

@@ -1,0 +1,10 @@
+/* 
+Short Reflection:
+
+I learned how to use React and Material-UI to build a small dashboard. Some components
+were easy for me, like the Card and List. The Table with sorting and pagination was harder,
+since I had to figure out how to manage the data. Using the Avatar with Badge helped me 
+understand styling. The Accordion was simple but showed me how to organize information for 
+users. This project feels realistic because dashboards like this are used in real-world apps. 
+Overall, I feel more confident applying these components in future projects.
+*/
